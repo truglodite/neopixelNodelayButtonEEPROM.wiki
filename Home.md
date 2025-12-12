@@ -20,7 +20,7 @@ When installing the circuit on the frame, make sure the beetle board is isolated
 
 ![alt](https://github.com/truglodite/neopixelNodelayButtonEEPROM/blob/main/images/beetleLEDs.jpg)
 
-## Modifying Betaflight
+## Modifying Betaflight (Pavo AIO specific)
 
 Control of the LED’s is done through betaflight pinio. The Pavo Pro fc should come already configured with a USER1 mode, which toggles the TX6 pin on/off. This pin is already prepared for toggling the pin on the beetle board which will turn the LEDs on and off. You need to add a USER2 for mode control via transmitter. In betaflight CLI enter the lines (for the betafpv 2-3s 20A aio only!):
 
@@ -32,6 +32,12 @@ Control of the LED’s is done through betaflight pinio. The Pavo Pro fc should 
 Next in the betaflight modes tab, select ranges for both USER1 and USER2, using different channels on your Tx. Verify that you can individually enable/disable USER1 and USER2 from your tx switches. Note in the above image the User2 logic is shown backwards; it’s actually high = lock pattern, and low = change pattern.
 
 Once it’s all wired up, and both betaflight pinio’s are working properly, the LED strip should now be fully functional. If you would like to modify colors, change speed of patterns, use LED strips with more or less LEDs, read the sections below.
+
+## For Other FC's & FW
+
+It is possible to use this project with other flight controllers running Betaflight. The user must determine if there are enough free pins available to support 2x PINIO outputs, and configure them accordingly.
+
+This project can be used with iNav as well. If iNav supports USER1 and/or USER2 functions, you can configure those to control on/off and modes in flight. If iNav has only USER1 or no USERX functionality, you may have to use a hardware switch for on/off and/or a hardware button to change patterns. As of writing this, iNav unfortunately does not support resource remapping to reconfigure unused pins (UART for example) for use as USERX functions.
 
 ## Customizing the Code
 
