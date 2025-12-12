@@ -86,9 +86,8 @@ This means the pattern gets updated every 100 milliseconds. To speed the pattern
 ## Bonus tips for editing patterns:
 Note it’s a good idea to test/check colors and other changes before heading out to fly. As soon as changes are uploaded the code will start running giving immediate visual feedback on changes. No battery is needed as the USB will supply power to the beetle and the FC. When rapid testing edits, you don’t have to verify every time, since ‘upload’ will also recompile if any changes are made. It helps to first “lock” the pattern you want to edit with the TX first. This will make the program start up the edited pattern right after flashing (without having to cycle through patterns to see it).
 
-
-
-
+## More/Less LED's
+This example has been focused on the Pavo Pro, but this code can be used with many other airframes. To change the number of LED's in code to match your desired length of LED strip, simply edit the `LED_COUNT`. It's sometimes not easy to count each LED, but fortunately if you're off a little the code will still run. To get LED_COUNT just right, connect your LEDs while compiling, start low with a low LED_COUNT value, and work your way up until the last LED lights up.
 
 
 
