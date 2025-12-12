@@ -10,7 +10,7 @@ This idea may be used on almost any quadcopter, but this document includes detai
  or
 - Digispark Attiny85 board (requires mods to work, but can be made smaller/lighter): https://www.amazon.com/AiTrip-Digispark-Kickstarter-Attiny85-Development/dp/B0836WXQQR/
 
-- A ~485mm length of cobb LED strip (WS2812, 5V, 160led/m, 5mm wide): https://www.amazon.com/dp/B0D174Y9F3
+- Addressable Cobb LED strip (WS2812, 5V, 160led/m, 5mm wide... 485mm fits the pavo pro): https://www.amazon.com/dp/B0D174Y9F3
 
 - 5V 2A bec
 
