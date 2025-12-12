@@ -6,6 +6,7 @@ This idea may be used on almost any quadcopter, but this document includes detai
 - Pavo Pro quadcopter (w/ Betafpv 2-3s 20A aio)
 
 - Arduino Beetle board: https://www.amazon.com/dp/B01B0IQFU4
+
  or
 - Digispark Attiny85 board: https://www.amazon.com/AiTrip-Digispark-Kickstarter-Attiny85-Development/dp/B0836WXQQR/
 
