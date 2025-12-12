@@ -75,14 +75,8 @@ This means the pattern gets updated every 100 milliseconds. To speed the pattern
 Bonus tips for editing patterns:
 Note it’s a good idea to test/check colors and other changes before heading out to fly. As soon as changes are uploaded the code will start running giving immediate visual feedback on changes. No battery is needed as the USB will supply power to the beetle and the FC. When rapid testing edits, you don’t have to verify every time, since ‘upload’ will also recompile if any changes are made. It helps to first “lock” the pattern you want to edit with the TX first. This will make the program start up the edited pattern right after flashing (without having to cycle through patterns to see it).
 
-
-
-
-
-
-
 Notes on using a Digispark ATTINY85 board:
-
+![alt](https://github.com/truglodite/neopixelNodelayButtonEEPROM/blob/main/images/digisparkATTINY85leds.jpg)
 
 The Attiny85 Digispark board has a built in LED connected to pin P1, which acts as a pulldown on the LED mode output. This LED must be removed (see image) to prevent issues with controlling mode from the TX. When cutting off the USB part (as shown in the image above), be careful not to cut the traces and vias near the cutting line. After cutting off the USB plug you may still want a way to connect to usb for future uploads. The easy solution is to use a Betafpv USB-C adapter that comes with many of the newer Betafpv quads (including the Pavo series… by now most FPVers have one of 2 of these to spare). The best way to install the adapter is with a 4-pin JST-SH harness to the Digispark board as shown above; 5V is wired to the 5V pad, ground to the GND pad, P4 to D+, and P3 to D-. Now when you want to flash new LED firmware, just plug the cable in to the adapter (ensure the battery and FC usb are not plugged in while doing this). Optionally you could remove the bulky 7805 regulator IC from the Digispark board to save additional weight, since it is bypassed on this circuit.
 
