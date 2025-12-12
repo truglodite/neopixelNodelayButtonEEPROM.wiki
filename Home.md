@@ -44,9 +44,11 @@ Once it’s all wired up, and both betaflight pinio’s are working properly, th
 
 ## For Other FC's & FW
 
-It is possible to use this project with other flight controllers running Betaflight. The user must determine if there are enough free pins available to support 2x PINIO outputs, and configure them accordingly.
+It is possible to use this project with other flight controllers running Betaflight. The user must determine if there are enough free pins available to support 2x PINIO outputs, and remap/configure them accordingly.
 
-This project can be used with iNav as well. If iNav supports USER1 and/or USER2 functions, you can configure those to control on/off and modes in flight. If iNav has only USER1 or no USERX functionality, you may have to use a hardware switch for on/off and/or a hardware button to change patterns. As of writing this, iNav unfortunately does not support resource remapping to reconfigure unused pins (UART for example) for use as USERX functions.
+This project can be used with iNav as well. If iNav supports USER1 and USER2 functions, you are in luck and can have both on/off and pattern control in flight. If iNav has only USER1, you can use that for either on/off or modes, and install a hardware switch for the other function. As of writing this, iNav unfortunately does not support resource remapping to reconfigure unused pins (UART for example) for use as USERX functions.
+
+Lastly, you could skip using an FC and just use a switch for on/off and a button for modes, for full manual control.
 
 ## Customizing the Code
 
