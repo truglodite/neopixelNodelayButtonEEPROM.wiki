@@ -18,7 +18,7 @@ Installation
 Wire the hardware as shown below. Before soldering to the LED strip, first peel back the adhesive a little to verify you are soldering to the IN end, not the OUT end. The LEDs won’t light up if you get it backwards. Note the black band on the diode has to be oriented correctly as well.
 When installing the circuit on the frame, make sure the beetle board is isolated from nearby CF and metal bolts. Sticking it to the frame with some double sided tape is usually enough. If you have room you can also heatshrink the whole PCB after soldering the wires.
 
-![alt]https://github.com/truglodite/neopixelNodelayButtonEEPROM/blob/main/images/beetleLEDs.jpg(url)
+![alt]https://github.com/truglodite/neopixelNodelayButtonEEPROM/blob/main/images/beetleLEDs.jpg
 
 Modifying Betaflight
 
